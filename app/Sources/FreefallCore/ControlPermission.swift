@@ -14,14 +14,14 @@ public enum ControlPermission {
 
     /// The name System Settings shows for it on macOS `v`.
     public static func name(_ v: OperatingSystemVersion = ProcessInfo.processInfo.operatingSystemVersion) -> String {
-        movesToOverride(v) ? overrideName : "Accessibility"
+        movesToOverride(v) ? overrideName : "辅助功能"
     }
 
     /// One line under the permission row, nil where the old name still holds.
     public static func note(_ v: OperatingSystemVersion = ProcessInfo.processInfo.operatingSystemVersion) -> String? {
         guard movesToOverride(v) else { return nil }
-        return "On this macOS, Accessibility for apps like Freefall is called \(overrideName). "
-            + "You can choose only the apps Freefall may control (Ask First or At Any Time) "
-            + "instead of Bypass System Protections."
+        return "在此 macOS 上，Freefall 这类应用的辅助功能称为 \(overrideName)。"
+            + "你可以只选择 Freefall 可控制的应用（每次询问或随时允许），"
+            + "而不必选择“绕过系统保护”。"
     }
 }

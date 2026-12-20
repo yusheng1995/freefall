@@ -6,6 +6,8 @@
   </picture>
 </h1>
 
+> **简体中文界面分支（freefall-zh）**：本仓库基于上游 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)（commit `4ddb9ab`），将 macOS 客户端界面文案汉化为简体中文（中文优先，不随系统语言切换）。翻译规范见 [LOCALIZATION_ZH.md](LOCALIZATION_ZH.md)。仅本地化界面文案，未改动上游功能逻辑。
+
 <p align="center">
   <a href="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml"><img src="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
